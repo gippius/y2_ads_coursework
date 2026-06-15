@@ -1,0 +1,6 @@
+course_project.exe
+*.zip
+*.log
+*.tmp
+bin/
+dist/
