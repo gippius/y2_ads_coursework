@@ -4,3 +4,4 @@ course_project.exe
 *.tmp
 bin/
 dist/
+.idea/
